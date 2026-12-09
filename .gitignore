@@ -8,3 +8,6 @@ item_semantic_ids.pt
 rqvae.pt
 train_token_sequences.pkl
 checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
